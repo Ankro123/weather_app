@@ -1,0 +1,5 @@
+openmeteo_requests
+pandas
+matplotlib
+requests_cache
+retry_requests
