@@ -3,3 +3,5 @@ pandas
 matplotlib
 requests_cache
 retry_requests
+serpapi
+dotenv
